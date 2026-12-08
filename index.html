@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CodeNest | First Steps in Web Coding</title>
+<meta name="description" content="CodeNest helps beginners learn HTML, CSS and JavaScript basics, try code live and fix common mistakes.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<!-- Paste your Google tag / AdSense script here -->
+<style>
+:root{--brown:#3b2418;--twig:#a45a2a;--yolk:#ffd23f;--shell:#fffaf0;--egg:#bfe8e3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:var(--shell);color:var(--brown);line-height:1.7}
+h1,h2,h3,.logo{font-family:'Space Grotesk',Arial,sans-serif;line-height:1.2}
+.w{max-width:1100px;margin:auto;padding:0 22px}
+.bar{background:var(--brown);color:var(--shell)}
+.bar .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:16px;padding-bottom:16px}
+.logo{font-size:1.4rem;font-weight:700}
+.bar a{color:var(--yolk);margin-right:18px;text-decoration:none}
+header{background:var(--yolk);padding:56px 0}
+h1{font-size:clamp(2.3rem,6vw,4.2rem);margin-bottom:14px;max-width:14em}
+header p{max-width:36em;font-size:1.15rem}
+.play{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+textarea,iframe{width:100%;height:290px;border:3px solid var(--brown);border-radius:12px}
+textarea{background:var(--brown);color:#ffe9b0;font:15px/1.6 Consolas,monospace;padding:16px;resize:vertical}
+iframe{background:#fff}
+section{padding:60px 0}
+h2{font-size:clamp(1.7rem,3.5vw,2.5rem);margin-bottom:20px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.egg{background:var(--egg);border-radius:50% 50% 24px 24px/30% 30% 24px 24px;padding:54px 24px 28px;text-align:center}
+.bug{display:grid;grid-template-columns:1fr 2fr;gap:20px;padding:18px 0;border-bottom:3px dotted var(--twig)}
+code{background:#ffedb8;padding:2px 6px;border-radius:5px}
+.plan{background:#fff;border:3px solid var(--twig);border-radius:18px;padding:30px}
+.plan ul{padding-left:22px}
+.disc{background:var(--egg);border-radius:18px;padding:28px}
+.ad{text-align:center;margin:22px auto;padding:0 16px}
+footer{background:var(--brown);color:var(--shell);padding:36px 0}
+footer a{color:var(--yolk);margin-right:20px}
+@media(max-width:760px){.play,.three,.bug{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="w">
+  <div class="logo">&lt;🪺&gt; CodeNest</div>
+  <div><a href="#basics">Basics</a><a href="#bugs">Fix bugs</a><a href="#plan">Practice plan</a></div>
+</div></div>
+
+<header>
+<div class="w">
+  <h1>Write your first web page right here.</h1>
+  <p>CodeNest is a small, friendly place for beginners. Change the text or colours on the left and watch the result update.</p>
+  <div class="play">
+    <textarea id="src" spellcheck="false" aria-label="HTML editor">&lt;style&gt;
+  body { font-family: sans-serif; text-align: center; }
+  h1 { color: tomato; }
+&lt;/style&gt;
+
+&lt;h1&gt;Hello, world!&lt;/h1&gt;
+&lt;p&gt;I am learning to code.&lt;/p&gt;
+&lt;button&gt;A button&lt;/button&gt;</textarea>
+    <iframe id="out" title="Live preview" sandbox></iframe>
+  </div>
+</div>
+</header>
+
+<div class="ad"><!-- Ad slot 1: paste ad code here --></div>
+
+<section id="basics">
+<div class="w">
+  <h2>Three languages, three jobs</h2>
+  <div class="three">
+    <div class="egg"><h3>HTML</h3><p>Gives a page its structure: headings, paragraphs, images, links and forms.</p></div>
+    <div class="egg"><h3>CSS</h3><p>Controls the look: colours, fonts, spacing and how the layout fits a phone.</p></div>
+    <div class="egg"><h3>JavaScript</h3><p>Adds behaviour, such as reacting to a click or updating content.</p></div>
+  </div>
+</div>
+</section>
+
+<div class="ad"><!-- Ad slot 2: paste ad code here --></div>
+
+<section id="bugs">
+<div class="w">
+  <h2>Stuck? Check these common mistakes</h2>
+  <div class="bug"><h3>The whole page turned bold</h3><p>A closing tag is probably missing. Every <code>&lt;b&gt;</code> needs a matching <code>&lt;/b&gt;</code>.</p></div>
+  <div class="bug"><h3>CSS is not working</h3><p>Look for a missing <code>;</code> or <code>}</code>, and check that the class name matches exactly.</p></div>
+  <div class="bug"><h3>An image does not appear</h3><p>Check the file name, folder path and capital letters. Add <code>alt</code> text to describe the picture.</p></div>
+  <div class="bug"><h3>A button does nothing</h3><p>Open your browser's developer console and read the first error message. It usually names a line number.</p></div>
+</div>
+</section>
+
+<section id="plan">
+<div class="w plan">
+  <h2>A gentle four-week practice plan</h2>
+  <ul>
+    <li><b>Week 1:</b> Make a page about a hobby using headings, lists and links.</li>
+    <li><b>Week 2:</b> Style it with colours, fonts and spacing.</li>
+    <li><b>Week 3:</b> Make the layout work on a small screen.</li>
+    <li><b>Week 4:</b> Add one JavaScript feature, such as a show or hide button.</li>
+  </ul>
+  <p style="margin-top:14px">Short, regular practice helps more than one long session. Go at your own pace.</p>
+</div>
+</section>
+
+<div class="ad"><!-- Ad slot 3: paste ad code here --></div>
+
+<section>
+<div class="w disc">
+  <h2>Disclaimer</h2>
+  <p>CodeNest provides general educational content only. It is not a certified course and does not promise a job, income or any particular result. The live editor is a simple practice preview that does not run scripts or save your work. Refer to official documentation for complete details. This page may show third-party ads, including ads from Google, which may use cookies. See our <a href="privacy.html">Privacy Policy</a>.</p>
+</div>
+</section>
+
+<footer>
+<div class="w">
+  <p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></p>
+  <p>© 2026 CodeNest. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+var s=document.getElementById('src'),o=document.getElementById('out');
+function run(){o.srcdoc=s.value}
+s.oninput=run;run();
+</script>
+</body>
+</html>
